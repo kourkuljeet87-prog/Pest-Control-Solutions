@@ -1,3 +1,16 @@
+import heroTechnicianImg from '../assets/images/hero_pest_technician_1796640726737.jpg';
+import aboutInspectionImg from '../assets/images/about_inspection_specialist_1796640726825.jpg';
+import antiTermiteImg from '../assets/images/service_anti_termite_1796640729419.jpg';
+import mosquitoControlImg from '../assets/images/service_mosquito_fogging_1796640729483.jpg';
+import rodentCommercialImg from '../assets/images/service_rodent_commercial_1796640728331.jpg';
+import cleanHomeSafetyImg from '../assets/images/safety_clean_home_1796640730134.jpg';
+import woodBorerImg from '../assets/images/service_wood_borer_1796642192754.jpg';
+import sanitizationImg from '../assets/images/service_sanitization_1796642192611.jpg';
+import bedBugsImg from '../assets/images/service_bed_bugs_1796642193618.jpg';
+import birdNettingImg from '../assets/images/service_bird_netting_1796642194899.jpg';
+import spiderCrawlingImg from '../assets/images/service_spider_crawling_1796642194053.jpg';
+import flyManagementImg from '../assets/images/service_fly_management_1796642194025.jpg';
+
 export const BUSINESS_INFO = {
   name: 'Bareilly Pest Control',
   owner: 'Sumit Kumar Agarwal',
@@ -19,21 +32,21 @@ export function buildWhatsAppUrl(message?: string): string {
 }
 
 export const BRAND_LOGO =
-  '/assets/aistudio/WhatsApp_Image_2026-12-07_at_5.27.33_PM_07dc6960.jpeg';
+  './assets/aistudio/WhatsApp_Image_2026-12-07_at_5.27.33_PM_07dc6960.jpeg';
 
 export const IMAGES = {
-  heroTechnician: '/src/assets/images/hero_pest_technician_1796640726737.jpg',
-  aboutInspection: '/src/assets/images/about_inspection_specialist_1796640726825.jpg',
-  antiTermite: '/src/assets/images/service_anti_termite_1796640729419.jpg',
-  mosquitoControl: '/src/assets/images/service_mosquito_fogging_1796640729483.jpg',
-  rodentCommercial: '/src/assets/images/service_rodent_commercial_1796640728331.jpg',
-  cleanHomeSafety: '/src/assets/images/safety_clean_home_1796640730134.jpg',
-  woodBorer: '/src/assets/images/service_wood_borer_1796642192754.jpg',
-  sanitization: '/src/assets/images/service_sanitization_1796642192611.jpg',
-  bedBugs: '/src/assets/images/service_bed_bugs_1796642193618.jpg',
-  birdNetting: '/src/assets/images/service_bird_netting_1796642194899.jpg',
-  spiderCrawling: '/src/assets/images/service_spider_crawling_1796642194053.jpg',
-  flyManagement: '/src/assets/images/service_fly_management_1796642194025.jpg',
+  heroTechnician: heroTechnicianImg,
+  aboutInspection: aboutInspectionImg,
+  antiTermite: antiTermiteImg,
+  mosquitoControl: mosquitoControlImg,
+  rodentCommercial: rodentCommercialImg,
+  cleanHomeSafety: cleanHomeSafetyImg,
+  woodBorer: woodBorerImg,
+  sanitization: sanitizationImg,
+  bedBugs: bedBugsImg,
+  birdNetting: birdNettingImg,
+  spiderCrawling: spiderCrawlingImg,
+  flyManagement: flyManagementImg,
 } as const;
 
 export type ServiceCategory =
